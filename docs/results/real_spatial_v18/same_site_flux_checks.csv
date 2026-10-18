@@ -1,0 +1,10 @@
+cluster,band,physical_sites,nonmonotone_detectability_sites,fraction_nonmonotone
+ngc0104,near_4_8,32,0,0.0
+ngc0104,middle_8_12,32,0,0.0
+ngc0104,outer_12_16,32,2,0.0625
+ngc6397,near_4_8,32,1,0.03125
+ngc6397,middle_8_12,32,0,0.0
+ngc6397,outer_12_16,32,0,0.0
+ngc6752,near_4_8,32,1,0.03125
+ngc6752,middle_8_12,32,0,0.0
+ngc6752,outer_12_16,32,0,0.0

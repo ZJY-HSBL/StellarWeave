@@ -1,0 +1,1860 @@
+{
+  "version": "0.18.0",
+  "kind": "THREE_CLUSTER_HST_TILE_BLOCK_BOOTSTRAP_PLANTED_STARS",
+  "source_github_actions_run_id": "39136351279",
+  "source_commit": "bfe7b8d6c39aa46d03b1df4f36dd2d4983c9ff39",
+  "clusters": [
+    {
+      "cluster": "ngc0104",
+      "distinct_site_count": 96,
+      "attempted": 288,
+      "original_HST_FITS_sha256": "3a297e695d92b9ee147986996c73ddc03ac471dcafca6399b7fb99c1cfafe765",
+      "input_source_report_sha256": "fb2bacde40012d0f21cfd8a378cdd706adf33927c04e022c9191246218c5d021",
+      "exposure_lineage_verified": false,
+      "effective_exposure_map_verified": false
+    },
+    {
+      "cluster": "ngc6397",
+      "distinct_site_count": 96,
+      "attempted": 288,
+      "original_HST_FITS_sha256": "6833575d7e3aed784f5425d16f96c1550c74827c0428c0fd5e5d591c12e7a096",
+      "input_source_report_sha256": "14fbec1b699364e20ed37795b407eed999090c2d379afebea0721dec97557188",
+      "exposure_lineage_verified": false,
+      "effective_exposure_map_verified": false
+    },
+    {
+      "cluster": "ngc6752",
+      "distinct_site_count": 96,
+      "attempted": 288,
+      "original_HST_FITS_sha256": "a89a2b91a9c15baeeccc60c8f78a0449cbf2ee444d378def7933d892ac29d860",
+      "input_source_report_sha256": "178e43dfdc2feb6e33535d7202700d505a95bb03e6e7825bb8653b086027399a",
+      "exposure_lineage_verified": false,
+      "effective_exposure_map_verified": false
+    }
+  ],
+  "bootstrap_random_seed": 20261018,
+  "tile_bootstrap_draws": 4000,
+  "resampling_unit": "physically disjoint original 512x512 HST tile, 8 per cluster",
+  "site_flux_repeats_treated_as_independent": false,
+  "tile_bootstrap_intervals_are_population_CIs": false,
+  "fixed_original_HST_background": true,
+  "calibrated_noise_covariance": false,
+  "external_astrometry_verified": false,
+  "instrumental_photometry_verified": false,
+  "original_total_unique_sites": 288,
+  "original_total_trials": 864,
+  "tile_stats": [
+    {
+      "cluster": "ngc0104",
+      "band": "near_4_8",
+      "flux_over_tile_rms": 80.0,
+      "sites": 32,
+      "evaluated_tiles": 8,
+      "tile_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tile_recovery_fraction": [
+        0.25,
+        0.75,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.25,
+        0.25
+      ],
+      "tile_median_paired_local_minus_center_abs_error": [
+        -0.09817445534047917,
+        0.0032413473099911494,
+        -0.05209387132704832,
+        0.04377817014827725,
+        0.0017460204297195248,
+        -0.13520965282750452,
+        0.08086325073615684,
+        -0.16651127872320262
+      ],
+      "mean_tile_recovery_fraction": 0.4375,
+      "tile_bootstrap_95pct_recovery": [
+        0.3125,
+        0.5625
+      ],
+      "mean_tile_median_paired_abs_error": -0.04029505869926123,
+      "tile_bootstrap_95pct_mean_tile_paired_abs_error": [
+        -0.0980028748898685,
+        0.015468574356000528
+      ]
+    },
+    {
+      "cluster": "ngc0104",
+      "band": "near_4_8",
+      "flux_over_tile_rms": 200.0,
+      "sites": 32,
+      "evaluated_tiles": 8,
+      "tile_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tile_recovery_fraction": [
+        0.25,
+        1.0,
+        0.75,
+        0.75,
+        0.75,
+        0.5,
+        0.5,
+        0.25
+      ],
+      "tile_median_paired_local_minus_center_abs_error": [
+        0.02535697219914667,
+        -0.011798194338367166,
+        -0.0332665499648556,
+        0.07304143571031664,
+        -0.006965023531795199,
+        -0.10019225689422918,
+        0.04609689220147012,
+        -0.1091071565192504
+      ],
+      "mean_tile_recovery_fraction": 0.59375,
+      "tile_bootstrap_95pct_recovery": [
+        0.4375,
+        0.78125
+      ],
+      "mean_tile_median_paired_abs_error": -0.014604235142195514,
+      "tile_bootstrap_95pct_mean_tile_paired_abs_error": [
+        -0.05619191726143207,
+        0.027135272941721224
+      ]
+    },
+    {
+      "cluster": "ngc0104",
+      "band": "near_4_8",
+      "flux_over_tile_rms": 500.0,
+      "sites": 32,
+      "evaluated_tiles": 8,
+      "tile_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tile_recovery_fraction": [
+        0.75,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.75,
+        1.0,
+        0.75
+      ],
+      "tile_median_paired_local_minus_center_abs_error": [
+        0.055618894486200166,
+        0.0354131957961215,
+        -0.0030868533134461376,
+        -0.06778926777538968,
+        0.003102193115242055,
+        -0.09118413019185148,
+        -0.00342152823345801,
+        -0.08434078321740321
+      ],
+      "mean_tile_recovery_fraction": 0.90625,
+      "tile_bootstrap_95pct_recovery": [
+        0.8125,
+        0.96875
+      ],
+      "mean_tile_median_paired_abs_error": -0.019461034916748103,
+      "tile_bootstrap_95pct_mean_tile_paired_abs_error": [
+        -0.055709271849587266,
+        0.016068598886787796
+      ]
+    },
+    {
+      "cluster": "ngc0104",
+      "band": "middle_8_12",
+      "flux_over_tile_rms": 80.0,
+      "sites": 32,
+      "evaluated_tiles": 8,
+      "tile_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tile_recovery_fraction": [
+        1.0,
+        0.75,
+        0.75,
+        0.5,
+        0.75,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tile_median_paired_local_minus_center_abs_error": [
+        0.03415000624558035,
+        0.03581154333129069,
+        -0.008537484701643665,
+        0.06669499921824747,
+        -0.004736347565843079,
+        -0.007882029722444596,
+        0.03784346253354489,
+        0.007833830660875118
+      ],
+      "mean_tile_recovery_fraction": 0.84375,
+      "tile_bootstrap_95pct_recovery": [
+        0.71875,
+        0.96875
+      ],
+      "mean_tile_median_paired_abs_error": 0.020147247499950897,
+      "tile_bootstrap_95pct_mean_tile_paired_abs_error": [
+        0.002847184170975261,
+        0.03837215578027693
+      ]
+    },
+    {
+      "cluster": "ngc0104",
+      "band": "middle_8_12",
+      "flux_over_tile_rms": 200.0,
+      "sites": 32,
+      "evaluated_tiles": 8,
+      "tile_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tile_recovery_fraction": [
+        1.0,
+        0.75,
+        1.0,
+        1.0,
+        0.75,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tile_median_paired_local_minus_center_abs_error": [
+        -0.010330076449640919,
+        0.03606575713062296,
+        -0.014392917951174401,
+        0.06401895334528074,
+        -0.010020761081578582,
+        0.055113257115689845,
+        0.03459358283504149,
+        0.041360339319563906
+      ],
+      "mean_tile_recovery_fraction": 0.9375,
+      "tile_bootstrap_95pct_recovery": [
+        0.84375,
+        1.0
+      ],
+      "mean_tile_median_paired_abs_error": 0.02455101678297563,
+      "tile_bootstrap_95pct_mean_tile_paired_abs_error": [
+        0.002865405496116559,
+        0.044004371491577134
+      ]
+    },
+    {
+      "cluster": "ngc0104",
+      "band": "middle_8_12",
+      "flux_over_tile_rms": 500.0,
+      "sites": 32,
+      "evaluated_tiles": 8,
+      "tile_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tile_recovery_fraction": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.75,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tile_median_paired_local_minus_center_abs_error": [
+        0.04578808516630628,
+        0.0001625949207651814,
+        0.019166807714308995,
+        -0.033155907353474914,
+        -0.01401513663732603,
+        0.05487374528464696,
+        -0.00579192039302328,
+        -0.017837853237688744
+      ],
+      "mean_tile_recovery_fraction": 0.96875,
+      "tile_bootstrap_95pct_recovery": [
+        0.90625,
+        1.0
+      ],
+      "mean_tile_median_paired_abs_error": 0.006148801933064306,
+      "tile_bootstrap_95pct_mean_tile_paired_abs_error": [
+        -0.013218455972986135,
+        0.027409568621950268
+      ]
+    },
+    {
+      "cluster": "ngc0104",
+      "band": "outer_12_16",
+      "flux_over_tile_rms": 80.0,
+      "sites": 32,
+      "evaluated_tiles": 8,
+      "tile_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tile_recovery_fraction": [
+        1.0,
+        1.0,
+        1.0,
+        0.75,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tile_median_paired_local_minus_center_abs_error": [
+        0.04330177643630728,
+        -0.04437428374500796,
+        0.011434747874750295,
+        0.0474783255809047,
+        -0.0005964561735555055,
+        0.06518982968487216,
+        -0.008485080711139369,
+        -0.01016088839457905
+      ],
+      "mean_tile_recovery_fraction": 0.96875,
+      "tile_bootstrap_95pct_recovery": [
+        0.90625,
+        1.0
+      ],
+      "mean_tile_median_paired_abs_error": 0.01297349631906907,
+      "tile_bootstrap_95pct_mean_tile_paired_abs_error": [
+        -0.009971552830395435,
+        0.03708962009287706
+      ]
+    },
+    {
+      "cluster": "ngc0104",
+      "band": "outer_12_16",
+      "flux_over_tile_rms": 200.0,
+      "sites": 32,
+      "evaluated_tiles": 8,
+      "tile_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tile_recovery_fraction": [
+        1.0,
+        1.0,
+        1.0,
+        0.75,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tile_median_paired_local_minus_center_abs_error": [
+        -0.04788988337227156,
+        -0.008616284549127065,
+        0.04118518197118177,
+        0.02026948366906578,
+        -0.008589042386935516,
+        0.05693422470823861,
+        0.0022232986590842788,
+        0.05132320962150157
+      ],
+      "mean_tile_recovery_fraction": 0.96875,
+      "tile_bootstrap_95pct_recovery": [
+        0.90625,
+        1.0
+      ],
+      "mean_tile_median_paired_abs_error": 0.013355023540092232,
+      "tile_bootstrap_95pct_mean_tile_paired_abs_error": [
+        -0.009581548284739175,
+        0.03622744558917194
+      ]
+    },
+    {
+      "cluster": "ngc0104",
+      "band": "outer_12_16",
+      "flux_over_tile_rms": 500.0,
+      "sites": 32,
+      "evaluated_tiles": 8,
+      "tile_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tile_recovery_fraction": [
+        1.0,
+        0.75,
+        1.0,
+        0.75,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tile_median_paired_local_minus_center_abs_error": [
+        0.03585795651559312,
+        0.033250548543027975,
+        -0.0347609039464929,
+        -0.010247813184980335,
+        -0.01897568693124474,
+        0.04386579104308179,
+        0.05150232981453895,
+        0.037935203223074254
+      ],
+      "mean_tile_recovery_fraction": 0.9375,
+      "tile_bootstrap_95pct_recovery": [
+        0.875,
+        1.0
+      ],
+      "mean_tile_median_paired_abs_error": 0.017303428134574764,
+      "tile_bootstrap_95pct_mean_tile_paired_abs_error": [
+        -0.004698408904521952,
+        0.03711709033678472
+      ]
+    },
+    {
+      "cluster": "ngc6397",
+      "band": "near_4_8",
+      "flux_over_tile_rms": 80.0,
+      "sites": 32,
+      "evaluated_tiles": 8,
+      "tile_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tile_recovery_fraction": [
+        0.75,
+        0.25,
+        0.25,
+        0.75,
+        0.75,
+        1.0,
+        0.75,
+        1.0
+      ],
+      "tile_median_paired_local_minus_center_abs_error": [
+        -0.005591194228440392,
+        -0.03348845907875035,
+        -0.4985633582861331,
+        -0.006751296411873152,
+        -0.009189308090135039,
+        0.008049961607463709,
+        -0.01419259332191515,
+        -0.004872278716754141
+      ],
+      "mean_tile_recovery_fraction": 0.6875,
+      "tile_bootstrap_95pct_recovery": [
+        0.5,
+        0.875
+      ],
+      "mean_tile_median_paired_abs_error": -0.07057481581581719,
+      "tile_bootstrap_95pct_mean_tile_paired_abs_error": [
+        -0.19546785297576005,
+        -0.0036711282838680745
+      ]
+    },
+    {
+      "cluster": "ngc6397",
+      "band": "near_4_8",
+      "flux_over_tile_rms": 200.0,
+      "sites": 32,
+      "evaluated_tiles": 8,
+      "tile_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tile_recovery_fraction": [
+        0.75,
+        0.5,
+        0.25,
+        0.75,
+        0.75,
+        1.0,
+        0.75,
+        1.0
+      ],
+      "tile_median_paired_local_minus_center_abs_error": [
+        -0.001172821883980187,
+        -0.016823202415470088,
+        -0.2179783437390237,
+        -0.009115759386971619,
+        -0.007530241131815675,
+        -0.0007877384181980219,
+        -0.014455009468333311,
+        -0.00522547986882968
+      ],
+      "mean_tile_recovery_fraction": 0.71875,
+      "tile_bootstrap_95pct_recovery": [
+        0.5625,
+        0.875
+      ],
+      "mean_tile_median_paired_abs_error": -0.034136074539077785,
+      "tile_bootstrap_95pct_mean_tile_paired_abs_error": [
+        -0.0878915747597878,
+        -0.005120421101771056
+      ]
+    },
+    {
+      "cluster": "ngc6397",
+      "band": "near_4_8",
+      "flux_over_tile_rms": 500.0,
+      "sites": 32,
+      "evaluated_tiles": 8,
+      "tile_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tile_recovery_fraction": [
+        0.75,
+        0.75,
+        0.25,
+        0.75,
+        1.0,
+        1.0,
+        0.75,
+        1.0
+      ],
+      "tile_median_paired_local_minus_center_abs_error": [
+        0.0006475239653066364,
+        -0.01369876273789581,
+        -0.09220249417972548,
+        -0.008121274709297754,
+        -0.0019129739267102666,
+        0.007954788865031346,
+        -0.01675408172928574,
+        -0.0065390827334784
+      ],
+      "mean_tile_recovery_fraction": 0.78125,
+      "tile_bootstrap_95pct_recovery": [
+        0.625,
+        0.9375
+      ],
+      "mean_tile_median_paired_abs_error": -0.016328294648256934,
+      "tile_bootstrap_95pct_mean_tile_paired_abs_error": [
+        -0.03987598059609503,
+        -0.00117745819451696
+      ]
+    },
+    {
+      "cluster": "ngc6397",
+      "band": "middle_8_12",
+      "flux_over_tile_rms": 80.0,
+      "sites": 32,
+      "evaluated_tiles": 8,
+      "tile_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tile_recovery_fraction": [
+        1.0,
+        1.0,
+        0.75,
+        0.75,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tile_median_paired_local_minus_center_abs_error": [
+        0.008822297304801982,
+        0.014388994468663274,
+        0.016316406057610276,
+        -0.004640636091934873,
+        -0.007856877149587143,
+        0.0014870911239226164,
+        -0.019222696060818327,
+        0.0012479974525670678
+      ],
+      "mean_tile_recovery_fraction": 0.9375,
+      "tile_bootstrap_95pct_recovery": [
+        0.84375,
+        1.0
+      ],
+      "mean_tile_median_paired_abs_error": 0.0013178221381531094,
+      "tile_bootstrap_95pct_mean_tile_paired_abs_error": [
+        -0.006884089321551001,
+        0.009026000144488231
+      ]
+    },
+    {
+      "cluster": "ngc6397",
+      "band": "middle_8_12",
+      "flux_over_tile_rms": 200.0,
+      "sites": 32,
+      "evaluated_tiles": 8,
+      "tile_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tile_recovery_fraction": [
+        1.0,
+        1.0,
+        1.0,
+        0.75,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tile_median_paired_local_minus_center_abs_error": [
+        -0.004439792531370499,
+        -0.014025711005867601,
+        0.023008031253143036,
+        -0.0012639679540633608,
+        -0.009008327897037241,
+        -0.005533889107129649,
+        -0.020529220912210815,
+        0.003248449214464263
+      ],
+      "mean_tile_recovery_fraction": 0.96875,
+      "tile_bootstrap_95pct_recovery": [
+        0.90625,
+        1.0
+      ],
+      "mean_tile_median_paired_abs_error": -0.0035680536175089835,
+      "tile_bootstrap_95pct_mean_tile_paired_abs_error": [
+        -0.011268658007157484,
+        0.005837524653073084
+      ]
+    },
+    {
+      "cluster": "ngc6397",
+      "band": "middle_8_12",
+      "flux_over_tile_rms": 500.0,
+      "sites": 32,
+      "evaluated_tiles": 8,
+      "tile_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tile_recovery_fraction": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tile_median_paired_local_minus_center_abs_error": [
+        0.012310411495342049,
+        -0.00038713527894196093,
+        0.0118274964204413,
+        -0.002170622381707097,
+        -0.00685786148976892,
+        -0.0018803213920423022,
+        -0.018048822017533037,
+        0.0015745543432410594
+      ],
+      "mean_tile_recovery_fraction": 1.0,
+      "tile_bootstrap_95pct_recovery": [
+        1.0,
+        1.0
+      ],
+      "mean_tile_median_paired_abs_error": -0.00045403753762111344,
+      "tile_bootstrap_95pct_mean_tile_paired_abs_error": [
+        -0.0068281895270191455,
+        0.005371517686002262
+      ]
+    },
+    {
+      "cluster": "ngc6397",
+      "band": "outer_12_16",
+      "flux_over_tile_rms": 80.0,
+      "sites": 32,
+      "evaluated_tiles": 8,
+      "tile_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tile_recovery_fraction": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tile_median_paired_local_minus_center_abs_error": [
+        0.010698004274751864,
+        0.015409343046281228,
+        0.010650328630451962,
+        0.007614087111202903,
+        -0.004453271911566339,
+        -8.82162498000022e-05,
+        -0.0018594387154804368,
+        -0.0046703334686789885
+      ],
+      "mean_tile_recovery_fraction": 1.0,
+      "tile_bootstrap_95pct_recovery": [
+        1.0,
+        1.0
+      ],
+      "mean_tile_median_paired_abs_error": 0.004162562839645274,
+      "tile_bootstrap_95pct_mean_tile_paired_abs_error": [
+        -0.000879865018629154,
+        0.009173437721516797
+      ]
+    },
+    {
+      "cluster": "ngc6397",
+      "band": "outer_12_16",
+      "flux_over_tile_rms": 200.0,
+      "sites": 32,
+      "evaluated_tiles": 8,
+      "tile_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tile_recovery_fraction": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tile_median_paired_local_minus_center_abs_error": [
+        0.0148125207948765,
+        0.000927932703223824,
+        0.013242951346982466,
+        0.009550264353472731,
+        -0.004232681312871068,
+        -0.0037904310954507605,
+        -0.011554807722571404,
+        -0.0004765420154965276
+      ],
+      "mean_tile_recovery_fraction": 1.0,
+      "tile_bootstrap_95pct_recovery": [
+        1.0,
+        1.0
+      ],
+      "mean_tile_median_paired_abs_error": 0.0023099008815207207,
+      "tile_bootstrap_95pct_mean_tile_paired_abs_error": [
+        -0.0035850207673494986,
+        0.0083597697429848
+      ]
+    },
+    {
+      "cluster": "ngc6397",
+      "band": "outer_12_16",
+      "flux_over_tile_rms": 500.0,
+      "sites": 32,
+      "evaluated_tiles": 8,
+      "tile_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tile_recovery_fraction": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tile_median_paired_local_minus_center_abs_error": [
+        0.002265602682352544,
+        0.010091428382267327,
+        -0.009994925982514773,
+        -0.009437586792989894,
+        -0.004625840024517261,
+        -0.009818926750097063,
+        -0.01788857823229248,
+        0.004988674931719662
+      ],
+      "mean_tile_recovery_fraction": 1.0,
+      "tile_bootstrap_95pct_recovery": [
+        1.0,
+        1.0
+      ],
+      "mean_tile_median_paired_abs_error": -0.0043025189732589925,
+      "tile_bootstrap_95pct_mean_tile_paired_abs_error": [
+        -0.010369773249694144,
+        0.0019547605837036425
+      ]
+    },
+    {
+      "cluster": "ngc6752",
+      "band": "near_4_8",
+      "flux_over_tile_rms": 80.0,
+      "sites": 32,
+      "evaluated_tiles": 8,
+      "tile_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tile_recovery_fraction": [
+        0.5,
+        0.0,
+        0.75,
+        0.25,
+        0.25,
+        0.5,
+        1.0,
+        0.75
+      ],
+      "tile_median_paired_local_minus_center_abs_error": [
+        -0.06324732569140828,
+        -0.1841001280080038,
+        -0.05770317994353141,
+        -0.07000329423876117,
+        0.030717892946791114,
+        -0.06473385346788837,
+        0.0007083356282308016,
+        0.02211260889724386
+      ],
+      "mean_tile_recovery_fraction": 0.5,
+      "tile_bootstrap_95pct_recovery": [
+        0.28125,
+        0.71875
+      ],
+      "mean_tile_median_paired_abs_error": -0.04828111798466591,
+      "tile_bootstrap_95pct_mean_tile_paired_abs_error": [
+        -0.0965003632145818,
+        -0.007514881123339584
+      ]
+    },
+    {
+      "cluster": "ngc6752",
+      "band": "near_4_8",
+      "flux_over_tile_rms": 200.0,
+      "sites": 32,
+      "evaluated_tiles": 8,
+      "tile_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tile_recovery_fraction": [
+        0.75,
+        0.25,
+        0.75,
+        0.25,
+        0.5,
+        0.75,
+        0.75,
+        0.75
+      ],
+      "tile_median_paired_local_minus_center_abs_error": [
+        -0.09174653957747292,
+        -0.12327411850823172,
+        -0.03366090711348761,
+        -0.09583023776586219,
+        0.049873335768506555,
+        -0.07574398929074327,
+        0.01704004086187692,
+        -0.050440912085934084
+      ],
+      "mean_tile_recovery_fraction": 0.59375,
+      "tile_bootstrap_95pct_recovery": [
+        0.4375,
+        0.71875
+      ],
+      "mean_tile_median_paired_abs_error": -0.05047291596391854,
+      "tile_bootstrap_95pct_mean_tile_paired_abs_error": [
+        -0.08581185213914416,
+        -0.009296644790426805
+      ]
+    },
+    {
+      "cluster": "ngc6752",
+      "band": "near_4_8",
+      "flux_over_tile_rms": 500.0,
+      "sites": 32,
+      "evaluated_tiles": 8,
+      "tile_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tile_recovery_fraction": [
+        1.0,
+        0.5,
+        0.75,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tile_median_paired_local_minus_center_abs_error": [
+        -0.004648948268056716,
+        0.003747293017064751,
+        0.1043965144979431,
+        -0.02990614042433608,
+        -0.0011328481104851199,
+        -0.06972388049669168,
+        0.02671235285734084,
+        -0.012071459326567155
+      ],
+      "mean_tile_recovery_fraction": 0.84375,
+      "tile_bootstrap_95pct_recovery": [
+        0.6875,
+        0.96875
+      ],
+      "mean_tile_median_paired_abs_error": 0.002171610468276494,
+      "tile_bootstrap_95pct_mean_tile_paired_abs_error": [
+        -0.02772028072690265,
+        0.03692682733808917
+      ]
+    },
+    {
+      "cluster": "ngc6752",
+      "band": "middle_8_12",
+      "flux_over_tile_rms": 80.0,
+      "sites": 32,
+      "evaluated_tiles": 8,
+      "tile_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tile_recovery_fraction": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.75,
+        0.75,
+        1.0,
+        1.0
+      ],
+      "tile_median_paired_local_minus_center_abs_error": [
+        0.02988807154467093,
+        -0.00475360342064951,
+        0.04512004790910758,
+        0.0245950070336919,
+        -0.013601096197718111,
+        0.05488343317877911,
+        0.01969261687426295,
+        -0.04403845768363953
+      ],
+      "mean_tile_recovery_fraction": 0.9375,
+      "tile_bootstrap_95pct_recovery": [
+        0.875,
+        1.0
+      ],
+      "mean_tile_median_paired_abs_error": 0.013973252404813164,
+      "tile_bootstrap_95pct_mean_tile_paired_abs_error": [
+        -0.00763326552946808,
+        0.03440713796482129
+      ]
+    },
+    {
+      "cluster": "ngc6752",
+      "band": "middle_8_12",
+      "flux_over_tile_rms": 200.0,
+      "sites": 32,
+      "evaluated_tiles": 8,
+      "tile_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tile_recovery_fraction": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.75,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tile_median_paired_local_minus_center_abs_error": [
+        -0.0626072046672457,
+        0.07922492536608808,
+        -0.030939926925190132,
+        -0.03464358958111146,
+        0.03434236143358147,
+        0.0008421802083325488,
+        0.02002147735606071,
+        -0.01914907641307726
+      ],
+      "mean_tile_recovery_fraction": 0.96875,
+      "tile_bootstrap_95pct_recovery": [
+        0.90625,
+        1.0
+      ],
+      "mean_tile_median_paired_abs_error": -0.001613606652820218,
+      "tile_bootstrap_95pct_mean_tile_paired_abs_error": [
+        -0.02897943189638528,
+        0.02986463389730033
+      ]
+    },
+    {
+      "cluster": "ngc6752",
+      "band": "middle_8_12",
+      "flux_over_tile_rms": 500.0,
+      "sites": 32,
+      "evaluated_tiles": 8,
+      "tile_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tile_recovery_fraction": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.75,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tile_median_paired_local_minus_center_abs_error": [
+        -0.010686203058123539,
+        0.005735330259108232,
+        0.05510803234933157,
+        0.049386860338152885,
+        0.05321466970199355,
+        -0.024264760943299265,
+        -0.007654664900364221,
+        -0.014575456558396283
+      ],
+      "mean_tile_recovery_fraction": 0.96875,
+      "tile_bootstrap_95pct_recovery": [
+        0.90625,
+        1.0
+      ],
+      "mean_tile_median_paired_abs_error": 0.013282975898550368,
+      "tile_bootstrap_95pct_mean_tile_paired_abs_error": [
+        -0.007188843063870448,
+        0.0364119963479216
+      ]
+    },
+    {
+      "cluster": "ngc6752",
+      "band": "outer_12_16",
+      "flux_over_tile_rms": 80.0,
+      "sites": 32,
+      "evaluated_tiles": 8,
+      "tile_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tile_recovery_fraction": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.75,
+        0.75
+      ],
+      "tile_median_paired_local_minus_center_abs_error": [
+        0.0005719511913025166,
+        -0.024333514684641247,
+        -0.05298552355238375,
+        0.03069389630561192,
+        0.002851663354136497,
+        -0.036646649393121566,
+        -0.03618152648494098,
+        0.011797005881047953
+      ],
+      "mean_tile_recovery_fraction": 0.9375,
+      "tile_bootstrap_95pct_recovery": [
+        0.84375,
+        1.0
+      ],
+      "mean_tile_median_paired_abs_error": -0.013029087172873583,
+      "tile_bootstrap_95pct_mean_tile_paired_abs_error": [
+        -0.030921172420912357,
+        0.005974743300426989
+      ]
+    },
+    {
+      "cluster": "ngc6752",
+      "band": "outer_12_16",
+      "flux_over_tile_rms": 200.0,
+      "sites": 32,
+      "evaluated_tiles": 8,
+      "tile_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tile_recovery_fraction": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.75
+      ],
+      "tile_median_paired_local_minus_center_abs_error": [
+        0.008042198792578108,
+        -0.06839413593029399,
+        0.049467853488986926,
+        0.04695005935539613,
+        0.034084141341840436,
+        -0.024321112089296416,
+        -0.0021228860238499646,
+        -0.01750456779486599
+      ],
+      "mean_tile_recovery_fraction": 0.96875,
+      "tile_bootstrap_95pct_recovery": [
+        0.90625,
+        1.0
+      ],
+      "mean_tile_median_paired_abs_error": 0.003275193892561905,
+      "tile_bootstrap_95pct_mean_tile_paired_abs_error": [
+        -0.024372193455821794,
+        0.02883954922193559
+      ]
+    },
+    {
+      "cluster": "ngc6752",
+      "band": "outer_12_16",
+      "flux_over_tile_rms": 500.0,
+      "sites": 32,
+      "evaluated_tiles": 8,
+      "tile_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tile_recovery_fraction": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tile_median_paired_local_minus_center_abs_error": [
+        -0.009797981114713541,
+        0.06272589962167838,
+        -0.08065943110717505,
+        -0.005333138572647323,
+        -0.04792371268493162,
+        -0.029057276039429057,
+        -0.00392047953280826,
+        0.04701203353610156
+      ],
+      "mean_tile_recovery_fraction": 1.0,
+      "tile_bootstrap_95pct_recovery": [
+        1.0,
+        1.0
+      ],
+      "mean_tile_median_paired_abs_error": -0.008369260736740615,
+      "tile_bootstrap_95pct_mean_tile_paired_abs_error": [
+        -0.03871750067323472,
+        0.022827768968599792
+      ]
+    }
+  ],
+  "spatial_tile_contrasts": [
+    {
+      "cluster": "ngc0104",
+      "near_band": "near_4_8",
+      "far_band": "outer_12_16",
+      "flux_over_tile_rms": 80.0,
+      "paired_evaluated_tiles": 8,
+      "far_minus_near_recovery_per_tile": [
+        0.75,
+        0.25,
+        0.5,
+        0.25,
+        0.5,
+        0.5,
+        0.75,
+        0.75
+      ],
+      "mean_tile_far_minus_near_recovery": 0.53125,
+      "tile_bootstrap_95pct_far_minus_near": [
+        0.40625,
+        0.65625
+      ],
+      "leave_one_tile_out_mean_range": [
+        0.5,
+        0.5714285714285714
+      ]
+    },
+    {
+      "cluster": "ngc0104",
+      "near_band": "near_4_8",
+      "far_band": "outer_12_16",
+      "flux_over_tile_rms": 200.0,
+      "paired_evaluated_tiles": 8,
+      "far_minus_near_recovery_per_tile": [
+        0.75,
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.5,
+        0.5,
+        0.75
+      ],
+      "mean_tile_far_minus_near_recovery": 0.375,
+      "tile_bootstrap_95pct_far_minus_near": [
+        0.1875,
+        0.5625
+      ],
+      "leave_one_tile_out_mean_range": [
+        0.32142857142857145,
+        0.42857142857142855
+      ]
+    },
+    {
+      "cluster": "ngc0104",
+      "near_band": "near_4_8",
+      "far_band": "outer_12_16",
+      "flux_over_tile_rms": 500.0,
+      "paired_evaluated_tiles": 8,
+      "far_minus_near_recovery_per_tile": [
+        0.25,
+        -0.25,
+        0.0,
+        -0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "mean_tile_far_minus_near_recovery": 0.03125,
+      "tile_bootstrap_95pct_far_minus_near": [
+        -0.09375,
+        0.15625
+      ],
+      "leave_one_tile_out_mean_range": [
+        0.0,
+        0.07142857142857142
+      ]
+    },
+    {
+      "cluster": "ngc0104",
+      "near_band": "near_4_8",
+      "far_band": "middle_8_12",
+      "flux_over_tile_rms": 80.0,
+      "paired_evaluated_tiles": 8,
+      "far_minus_near_recovery_per_tile": [
+        0.75,
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        0.75
+      ],
+      "mean_tile_far_minus_near_recovery": 0.40625,
+      "tile_bootstrap_95pct_far_minus_near": [
+        0.1875,
+        0.59375
+      ],
+      "leave_one_tile_out_mean_range": [
+        0.35714285714285715,
+        0.4642857142857143
+      ]
+    },
+    {
+      "cluster": "ngc0104",
+      "near_band": "near_4_8",
+      "far_band": "middle_8_12",
+      "flux_over_tile_rms": 200.0,
+      "paired_evaluated_tiles": 8,
+      "far_minus_near_recovery_per_tile": [
+        0.75,
+        -0.25,
+        0.25,
+        0.25,
+        0.0,
+        0.5,
+        0.5,
+        0.75
+      ],
+      "mean_tile_far_minus_near_recovery": 0.34375,
+      "tile_bootstrap_95pct_far_minus_near": [
+        0.125,
+        0.5625
+      ],
+      "leave_one_tile_out_mean_range": [
+        0.2857142857142857,
+        0.42857142857142855
+      ]
+    },
+    {
+      "cluster": "ngc0104",
+      "near_band": "near_4_8",
+      "far_band": "middle_8_12",
+      "flux_over_tile_rms": 500.0,
+      "paired_evaluated_tiles": 8,
+      "far_minus_near_recovery_per_tile": [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        -0.25,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "mean_tile_far_minus_near_recovery": 0.0625,
+      "tile_bootstrap_95pct_far_minus_near": [
+        -0.0625,
+        0.15625
+      ],
+      "leave_one_tile_out_mean_range": [
+        0.03571428571428571,
+        0.10714285714285714
+      ]
+    },
+    {
+      "cluster": "ngc6397",
+      "near_band": "near_4_8",
+      "far_band": "outer_12_16",
+      "flux_over_tile_rms": 80.0,
+      "paired_evaluated_tiles": 8,
+      "far_minus_near_recovery_per_tile": [
+        0.25,
+        0.75,
+        0.75,
+        0.25,
+        0.25,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "mean_tile_far_minus_near_recovery": 0.3125,
+      "tile_bootstrap_95pct_far_minus_near": [
+        0.125,
+        0.5
+      ],
+      "leave_one_tile_out_mean_range": [
+        0.25,
+        0.35714285714285715
+      ]
+    },
+    {
+      "cluster": "ngc6397",
+      "near_band": "near_4_8",
+      "far_band": "outer_12_16",
+      "flux_over_tile_rms": 200.0,
+      "paired_evaluated_tiles": 8,
+      "far_minus_near_recovery_per_tile": [
+        0.25,
+        0.5,
+        0.75,
+        0.25,
+        0.25,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "mean_tile_far_minus_near_recovery": 0.28125,
+      "tile_bootstrap_95pct_far_minus_near": [
+        0.125,
+        0.4375
+      ],
+      "leave_one_tile_out_mean_range": [
+        0.21428571428571427,
+        0.32142857142857145
+      ]
+    },
+    {
+      "cluster": "ngc6397",
+      "near_band": "near_4_8",
+      "far_band": "outer_12_16",
+      "flux_over_tile_rms": 500.0,
+      "paired_evaluated_tiles": 8,
+      "far_minus_near_recovery_per_tile": [
+        0.25,
+        0.25,
+        0.75,
+        0.25,
+        0.0,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "mean_tile_far_minus_near_recovery": 0.21875,
+      "tile_bootstrap_95pct_far_minus_near": [
+        0.0625,
+        0.40625
+      ],
+      "leave_one_tile_out_mean_range": [
+        0.14285714285714285,
+        0.25
+      ]
+    },
+    {
+      "cluster": "ngc6397",
+      "near_band": "near_4_8",
+      "far_band": "middle_8_12",
+      "flux_over_tile_rms": 80.0,
+      "paired_evaluated_tiles": 8,
+      "far_minus_near_recovery_per_tile": [
+        0.25,
+        0.75,
+        0.5,
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "mean_tile_far_minus_near_recovery": 0.25,
+      "tile_bootstrap_95pct_far_minus_near": [
+        0.09375,
+        0.4375
+      ],
+      "leave_one_tile_out_mean_range": [
+        0.17857142857142858,
+        0.2857142857142857
+      ]
+    },
+    {
+      "cluster": "ngc6397",
+      "near_band": "near_4_8",
+      "far_band": "middle_8_12",
+      "flux_over_tile_rms": 200.0,
+      "paired_evaluated_tiles": 8,
+      "far_minus_near_recovery_per_tile": [
+        0.25,
+        0.5,
+        0.75,
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "mean_tile_far_minus_near_recovery": 0.25,
+      "tile_bootstrap_95pct_far_minus_near": [
+        0.09375,
+        0.4375
+      ],
+      "leave_one_tile_out_mean_range": [
+        0.17857142857142858,
+        0.2857142857142857
+      ]
+    },
+    {
+      "cluster": "ngc6397",
+      "near_band": "near_4_8",
+      "far_band": "middle_8_12",
+      "flux_over_tile_rms": 500.0,
+      "paired_evaluated_tiles": 8,
+      "far_minus_near_recovery_per_tile": [
+        0.25,
+        0.25,
+        0.75,
+        0.25,
+        0.0,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "mean_tile_far_minus_near_recovery": 0.21875,
+      "tile_bootstrap_95pct_far_minus_near": [
+        0.09375,
+        0.375
+      ],
+      "leave_one_tile_out_mean_range": [
+        0.14285714285714285,
+        0.25
+      ]
+    },
+    {
+      "cluster": "ngc6752",
+      "near_band": "near_4_8",
+      "far_band": "outer_12_16",
+      "flux_over_tile_rms": 80.0,
+      "paired_evaluated_tiles": 8,
+      "far_minus_near_recovery_per_tile": [
+        0.5,
+        1.0,
+        0.25,
+        0.75,
+        0.75,
+        0.5,
+        -0.25,
+        0.0
+      ],
+      "mean_tile_far_minus_near_recovery": 0.4375,
+      "tile_bootstrap_95pct_far_minus_near": [
+        0.15625,
+        0.6875
+      ],
+      "leave_one_tile_out_mean_range": [
+        0.35714285714285715,
+        0.5357142857142857
+      ]
+    },
+    {
+      "cluster": "ngc6752",
+      "near_band": "near_4_8",
+      "far_band": "outer_12_16",
+      "flux_over_tile_rms": 200.0,
+      "paired_evaluated_tiles": 8,
+      "far_minus_near_recovery_per_tile": [
+        0.25,
+        0.75,
+        0.25,
+        0.75,
+        0.5,
+        0.25,
+        0.25,
+        0.0
+      ],
+      "mean_tile_far_minus_near_recovery": 0.375,
+      "tile_bootstrap_95pct_far_minus_near": [
+        0.21875,
+        0.5625
+      ],
+      "leave_one_tile_out_mean_range": [
+        0.32142857142857145,
+        0.42857142857142855
+      ]
+    },
+    {
+      "cluster": "ngc6752",
+      "near_band": "near_4_8",
+      "far_band": "outer_12_16",
+      "flux_over_tile_rms": 500.0,
+      "paired_evaluated_tiles": 8,
+      "far_minus_near_recovery_per_tile": [
+        0.0,
+        0.5,
+        0.25,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean_tile_far_minus_near_recovery": 0.15625,
+      "tile_bootstrap_95pct_far_minus_near": [
+        0.0,
+        0.3125
+      ],
+      "leave_one_tile_out_mean_range": [
+        0.10714285714285714,
+        0.17857142857142858
+      ]
+    },
+    {
+      "cluster": "ngc6752",
+      "near_band": "near_4_8",
+      "far_band": "middle_8_12",
+      "flux_over_tile_rms": 80.0,
+      "paired_evaluated_tiles": 8,
+      "far_minus_near_recovery_per_tile": [
+        0.5,
+        1.0,
+        0.25,
+        0.75,
+        0.5,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "mean_tile_far_minus_near_recovery": 0.4375,
+      "tile_bootstrap_95pct_far_minus_near": [
+        0.25,
+        0.65625
+      ],
+      "leave_one_tile_out_mean_range": [
+        0.35714285714285715,
+        0.5
+      ]
+    },
+    {
+      "cluster": "ngc6752",
+      "near_band": "near_4_8",
+      "far_band": "middle_8_12",
+      "flux_over_tile_rms": 200.0,
+      "paired_evaluated_tiles": 8,
+      "far_minus_near_recovery_per_tile": [
+        0.25,
+        0.75,
+        0.25,
+        0.75,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "mean_tile_far_minus_near_recovery": 0.375,
+      "tile_bootstrap_95pct_far_minus_near": [
+        0.25,
+        0.5
+      ],
+      "leave_one_tile_out_mean_range": [
+        0.32142857142857145,
+        0.39285714285714285
+      ]
+    },
+    {
+      "cluster": "ngc6752",
+      "near_band": "near_4_8",
+      "far_band": "middle_8_12",
+      "flux_over_tile_rms": 500.0,
+      "paired_evaluated_tiles": 8,
+      "far_minus_near_recovery_per_tile": [
+        0.0,
+        0.5,
+        0.25,
+        0.5,
+        -0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean_tile_far_minus_near_recovery": 0.125,
+      "tile_bootstrap_95pct_far_minus_near": [
+        -0.03125,
+        0.3125
+      ],
+      "leave_one_tile_out_mean_range": [
+        0.07142857142857142,
+        0.17857142857142858
+      ]
+    }
+  ],
+  "same_site_flux_nonmonotonicity": [
+    {
+      "cluster": "ngc0104",
+      "band": "near_4_8",
+      "physical_sites": 32,
+      "nonmonotone_detectability_sites": 0,
+      "fraction_nonmonotone": 0.0
+    },
+    {
+      "cluster": "ngc0104",
+      "band": "middle_8_12",
+      "physical_sites": 32,
+      "nonmonotone_detectability_sites": 0,
+      "fraction_nonmonotone": 0.0
+    },
+    {
+      "cluster": "ngc0104",
+      "band": "outer_12_16",
+      "physical_sites": 32,
+      "nonmonotone_detectability_sites": 2,
+      "fraction_nonmonotone": 0.0625
+    },
+    {
+      "cluster": "ngc6397",
+      "band": "near_4_8",
+      "physical_sites": 32,
+      "nonmonotone_detectability_sites": 1,
+      "fraction_nonmonotone": 0.03125
+    },
+    {
+      "cluster": "ngc6397",
+      "band": "middle_8_12",
+      "physical_sites": 32,
+      "nonmonotone_detectability_sites": 0,
+      "fraction_nonmonotone": 0.0
+    },
+    {
+      "cluster": "ngc6397",
+      "band": "outer_12_16",
+      "physical_sites": 32,
+      "nonmonotone_detectability_sites": 0,
+      "fraction_nonmonotone": 0.0
+    },
+    {
+      "cluster": "ngc6752",
+      "band": "near_4_8",
+      "physical_sites": 32,
+      "nonmonotone_detectability_sites": 1,
+      "fraction_nonmonotone": 0.03125
+    },
+    {
+      "cluster": "ngc6752",
+      "band": "middle_8_12",
+      "physical_sites": 32,
+      "nonmonotone_detectability_sites": 0,
+      "fraction_nonmonotone": 0.0
+    },
+    {
+      "cluster": "ngc6752",
+      "band": "outer_12_16",
+      "physical_sites": 32,
+      "nonmonotone_detectability_sites": 0,
+      "fraction_nonmonotone": 0.0
+    }
+  ],
+  "limits": [
+    "Eight HST tiles per cluster do not amount to eight independent visits or telescope exposures",
+    "Percentile resampling limits are exploratory sensitivity ranges conditioned on site-selection protocol",
+    "Every source site has three flux trials and must not be counted three times as an independent star",
+    "Nearest image peak is a crowding proxy, not truth-level stellar separation",
+    "Known-coordinate forced PRF fluxes are not calibrated photometry",
+    "No verified constituent exposures, per-pixel detector electron maps or science-grade Drizzle covariance"
+  ]
+}

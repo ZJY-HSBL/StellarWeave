@@ -1,8 +1,8 @@
 {
   "version": "0.17.0",
   "kind": "THREE_CLUSTER_EXPANDED_REAL_HST_PLANTED_STAR_BENCHMARK",
-  "source_github_actions_run_id": "39027770579",
-  "source_commit": "f1d9ac75528eab6845139d8eb57f8b2a7e3f6d52",
+  "source_github_actions_run_id": "39136351279",
+  "source_commit": "bfe7b8d6c39aa46d03b1df4f36dd2d4983c9ff39",
   "clusters": [
     {
       "cluster": "ngc6397",
@@ -10,9 +10,9 @@
       "distinct_injection_sites": 96,
       "recovered": 259,
       "recovery_fraction": 0.8993055555555556,
-      "source_report_sha256": "d37c8450fc04b59b11fbe2e9dd6ac49bca8c461c2dce039cac29ce68e4a7ad43",
+      "source_report_sha256": "14fbec1b699364e20ed37795b407eed999090c2d379afebea0721dec97557188",
       "original_fits_sha256": "6833575d7e3aed784f5425d16f96c1550c74827c0428c0fd5e5d591c12e7a096",
-      "original_prf_report_sha256": "747d446c0adc2a0317fbd7ea8a3c7abff84398846e4bf5c59b6acf36bbce90c9",
+      "original_prf_report_sha256": "d99352f309be809bf37f39436e0f226afcfd8e6d67d44f4e8bfb4e8f89c5d0e3",
       "lineage_audit": {
         "source_hdu_index": 0,
         "hdu_inventory": [
