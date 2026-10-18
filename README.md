@@ -4,12 +4,72 @@
 
 [![CI](https://github.com/ZJY-HSBL/StellarWeave/actions/workflows/ci.yml/badge.svg)](https://github.com/ZJY-HSBL/StellarWeave/actions/workflows/ci.yml) · [GitHub Releases](https://github.com/ZJY-HSBL/StellarWeave/releases)
 
-**v0.17.0 research prototype / 科研原型。** This repository does NOT yet contain a trained neural network, science-grade PSF photometry, or independently validated absolute astrometry. It DOES include real ACSGGCT/HST internal astrometric consistency measurements and held-out native-pixel PSF shape comparisons across three globular clusters, with measured tables, source reports and reproducible plots below.
+**v0.18.0 research prototype / 科研原型。** This repository does NOT yet contain a trained neural network, science-grade PSF photometry, or independently validated absolute astrometry. It DOES include real ACSGGCT/HST internal astrometric consistency measurements and held-out native-pixel PSF shape comparisons across three globular clusters, with measured tables, source reports and reproducible plots below.
 
 ## Purpose / 研究目标
 
 StellarWeave is designed to investigate faint stellar source detection, deblending, and measurement reliability in crowded telescope imagery. We are developing physically informed baselines, not merely applying YOLO to astronomy.
 
+## v0.18.0 — Spatial tile-block uncertainty for real HST artificial stars / 真实观测空间分块统计
+
+**Measured telescope evidence, not simulated plots:** This new spatial-statistics study uses all **864 existing v0.17 planted-star attempts at 288 distinct selected pixel locations** across NGC 6397, NGC 6752 and NGC 104. Each physical position was tested at 80×, 200× and 500× image-tile background RMS, so the three flux trials **must not be treated as independent source locations**. No v0.17 trial, star shape, crowding band, PRF training subset or detection result was changed, deleted or reselected.
+
+### Result: NGC 104 crowded-field recovery gap, by source brightness
+
+Each cluster has eight physically disjoint 512×512 HST areas. We compute the recovery fraction within each area for the four preselected pixel sites per distance/flux condition and compare **outer 12–16 px versus near 4–8 px** using the eight paired area contrasts. A fixed-seed, **4,000-draw spatial-tile bootstrap** gives exploratory 2.5%–97.5% percentile bounds. The observed eight-tile mean contrast is stated as **percentage points**, not as a relative percent change.
+
+| Real NGC 104 source injection flux | Outer minus near peak recovery | Eight-tile bootstrap exploratory 95% bounds | Leave-one-tile-out contrast range |
+|---|---:|---:|---:|
+| 80 × observed tile RMS | **+53.13 percentage points** | **+40.63 to +65.63 pp** | +50.00 to +57.14 pp |
+| 200 × observed tile RMS | **+37.50 pp** | +18.75 to +56.25 pp | +32.14 to +42.86 pp |
+| 500 × observed tile RMS | **+3.13 pp** | **−9.38 to +15.63 pp** | +0.00 to +7.14 pp |
+
+The low-flux gap is positive in **all eight NGC 104 tiles** (per-tile differences of +75, +25, +50, +25, +50, +50, +75, +75 percentage points). At 500× RMS, this gap is not consistently positive. The pattern is therefore consistent with stronger local confusion for faint injected peaks, **conditional on these particular HST images, artificial-star templates and selected source positions**. The area-bootstrap bounds are **NOT general-population 95% confidence intervals, independent HST exposure uncertainties, or proof of a physical crowding law**.
+
+![Actual HST planted-source detection fractions with eight-tile block bootstrap intervals](docs/results/real_spatial_v18/tile_block_recovery_intervals.png)
+
+### Full spatial comparison across three real HST star clusters
+
+| Real HST cluster | Outer-minus-near difference, 80 × RMS | Eight-tile bootstrap 95% bounds |
+|---|---:|---:|
+| NGC 6397 | +31.25 pp | +12.50 to +50.00 pp |
+| NGC 6752 | +43.75 pp | +15.63 to +68.75 pp |
+| **NGC 104** | **+53.13 pp** | **+40.63 to +65.63 pp** |
+
+![Real HST block-resampled paired near-versus-outer recovery contrast](docs/results/real_spatial_v18/spatial_contrast_uncertainty.png)
+
+### Paired local/center PRF errors can reverse by crowding group
+
+The amplitude metric uses the **true planted pixel position**, and remains an unweighted **native-pixel forced-fit error, not calibrated photometry**. Within every tile and band we calculate the median star-by-star absolute-error difference **local PRF − frozen center PRF**; these eight tile-median values are then averaged and resampled by tile. Negative differences favor local. For NGC 104 at 80× tile RMS:
+
+| Nearest originally detected peak | Mean of eight tile median paired errors (local − center) | Exploratory eight-tile bootstrap bounds |
+|---|---:|---:|
+| 4–8 px | −4.03 percentage points | −9.80 to +1.55 pp |
+| 8–12 px | **+2.01 pp** | **+0.28 to +3.84 pp** |
+| 12–16 px | +1.30 pp | −1.00 to +3.71 pp |
+
+This does **not** support a universal local-PRF superiority claim: different source neighborhoods favor different models. A small interval lying on one side of zero in an exploratory post hoc analysis is **not a confirmatory p-value or causal demonstration**. The original source selection focused on isolated bright candidate stars for PSF training; the injected crowded sources are still artificial.
+
+![Real HST spatial tile-block PRF paired relative flux errors](docs/results/real_spatial_v18/prf_error_tile_uncertainty.png)
+
+### Same-site flux dependence and exposure provenance
+
+Only **4 of the 288 distinct sites** show a nonmonotonic matched detection pattern as the injected flux increases across the three fixed levels: two in NGC 104, one in NGC 6397 and one in NGC 6752. This is possible because the source detection algorithm uses peak matching and can shift/blend or suppress a candidate with changing injected brightness; these observations have been retained and not 'corrected' to look monotonic.
+
+The source reports confirm that the three archived F606W images are **single 6000×6000 ACS/WFC science mosaics**, without independently established source-frame lineages, effective per-pixel weight/exposure maps, or validated noise covariance. `BUNIT=ELECTRONS` does **not** prove that output mosaic pixels are independent Poisson electron counts. This release does **not** invent exposure-level provenance, simulate physical detector shot noise, infer true stellar-population completeness or claim Gaia-validated astrometric precision. These are explicit outstanding prerequisites.
+
+### Full source evidence, tests, and reproducible plots
+
+The committed [v0.18 real HST evidence](docs/results/real_spatial_v18/) includes **27 tile/flux/distance summaries**, **18 spatial crowding contrasts**, **9 same-site monotonicity checks**, SHA-256 file provenance, unchanged source JSON reports, three measured PNG plots, and complete per-tile resampling measurements. Run this command to recreate the images from original data **without redownloading large FITS mosaics**:
+
+```bash
+python -m pip install -r requirements-smoke.txt
+python -m stellarweave.spatial_inference \
+  docs/results/real_spatial_v18/source_reports/*.json \
+  --out outputs/reproduced_v18
+```
+
+The full [three-cluster HST integration workflow](https://github.com/ZJY-HSBL/StellarWeave/actions/workflows/cross-region.yml) regenerates the v0.17 observational experiments, then performs this independent statistics pass; outputs are archived under their source GitHub Actions run ID. Tests fail closed on missing tiles or flux levels, duplicated or relabelled injected sources, changed pixel coordinates, missing trials, incorrect band assignment, and false physical-calibration claims. The bootstrap is **tile-block, not a naive 864-independent-samples bootstrap**.
 ## v0.17.0 — Expanded real HST crowding-distance artificial-star experiments / 拥挤场扩展验证
 
 **Actual three-cluster HST/ACS F606W experiments: 288 DISTINCT pixel injection sites; 864 one-at-a-time planted-source trials; 748 successfully redetected.** The original frozen center/local native-pixel PRFs are still trained only on non-injected bright HST training stars. Unlike v0.14's sparse ≥16 px isolated class for NGC 104 (only 4 isolated positions), this new protocol predeclares **three finite detected-nearest-peak distance bands: [4,8), [8,12), [12,16) pixels**, selects four sites per band per each of eight nonoverlapping HST tiles, requires at least 12 px between selected sites in the same tile, and tests three planted image-unit flux levels (80, 200 and 500 × local robust pixel RMS) at each physical site. All groups were decided **before looking at measured recovery**.
@@ -788,7 +848,8 @@ Unverified `--alignment wcs` or manual-shift positions are **diagnostic only**, 
 - **v0.15**: complete controlled added-noise robustness benchmark, 756 frozen artificial-star trials across three genuine HST mosaics, equal-variance IID vs spatially correlated Gaussian stress, all negative results retained with 3 genuine PNG figures. Physical Poisson noise is explicitly disabled on unverified mosaic electron units.
 - **v0.16**: five predeclared seeds for real-HST observed-star injection noise controls (2,520 trials), 30 per-seed groups, 240 noise-field audits, three real figures; source/exposure labels audited. Calibrated HST Poisson noise and Drizzle covariance explicitly not claimed.
 - **v0.17**: expanded real-HST artificial stars with fixed 4–8, 8–12, 12–16 px original-peak distance bands, 288 different pixel sites × three fluxes, 864 attempts (748 recovered); NGC 104 sampled at 96 different sites, with complete FIGURES/CSV/JSON and no fabricated detector-noise calibration. Single-HDU exposure lineage audit exposes unresolved instrument provenance.
-- **v0.18 (planned)**: acquire and verify actual ACS exposure-level/weight-map products and detector noise units, estimate injection recovery uncertainty using spatial bootstrap and more independent image regions, and pursue independent Gaia DR3 astrometry using verified exposure epochs.
+- **v0.18**: original 288 planted sites and 864 measurements reanalyzed with four thousand deterministic tile-block bootstrap draws, 18 eight-region near/middle/outer recovery contrasts, tile-leave-one-out robustness, 27 error-band summaries and three actual data plots. No extra exposures or astrophysically calibrated instrument noise claimed.
+- **v0.19 (planned)**: collect and validate constituent HST ACS exposure-level files or credible mapping to the survey mosaic and weight products, then create a physically defensible noise model with verified electron/exposure units; add independent spatial fields/observations before generalizing confidence intervals. Pursue Gaia DR3 checks only with verified epoch provenance.
 
 Cite the [survey archive](https://archive.stsci.edu/prepds/acsggct/), [Sarajedini et al. (2007)](https://arxiv.org/abs/astro-ph/0612598), and [Anderson et al. (2008)](https://arxiv.org/abs/0804.2025) when using the data.
 

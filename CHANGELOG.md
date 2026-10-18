@@ -1,5 +1,20 @@
 # Changelog
 
+## v0.18.0 — 2026-10-18
+
+**Spatially blocked statistical uncertainty for original three-cluster HST planted-star experiments.**
+
+- Added `stellarweave/spatial_inference.py`: strict immutable-site validation of the original v0.17 source reports (288 unique physical pixel sites, 864 trials, three fixed injection fluxes per site) and all eight original 512×512 disjoint spatial areas per cluster. Rejects missing or duplicated outcomes, moved source coordinates, altered spatial class assignments, and inconsistent site counts.
+- Added deterministic 4,000-resample spatial tile-block percentile intervals for recovery probability, paired eight-tile near-vs-outer detection contrast, and per-tile local-minus-center forced native-pixel PRF errors. Also reports leave-one-tile-out sensitivity ranges and the full eight tile-level observed measurements instead of naive independent-trial uncertainty.
+- Measured actual NGC 104 outer 12–16px minus near 4–8px recovery: at 80× tile background RMS **+53.13 percentage points** (eight-tile bootstrap interval +40.63 to +65.63 pp), at 200× RMS +37.50 pp (+18.75 to +56.25), at 500× RMS +3.13 pp (−9.38 to +15.63). The low-flux difference remains positive in all eight disjoint HST test areas.
+- NGC6397 and NGC6752 corresponding 80× RMS spatial contrasts are +31.25 pp (+12.50 to +50.00) and +43.75 pp (+15.63 to +68.75). These intervals describe resampling sensitivity within this one mosaic per cluster, **not source-population confidence intervals, independent telescope exposure uncertainties or validated causal effects**.
+- Added nuanced NGC 104 80× RMS paired local-vs-center forced-amplitude errors: mean of tile medians −4.03 pp for 4–8px, +2.01 pp for 8–12px, +1.30 pp for 12–16px. Mixed/negative model results retained; not calibrated physical photometry.
+- Across 288 distinct injected positions, exactly four have detection status that is nonmonotonic with increasing flux (NGC 104: 2, NGC 6397: 1, NGC 6752: 1); no trial was removed or retroactively altered.
+- Published authentic source-backed images, 27 real group rows, 18 spatial distance contrasts, nine same-site monotonicity checks, archived raw JSON and SHA-256 provenance in `docs/results/real_spatial_v18/`. Source reports reproduce plots without FITS download; genuine HST Actions pipeline regenerates all inputs and verifies output completeness.
+- Extended Python 3.11/3.12 smoke and astronomy CI with synthetic tests for truthful independent site counts, paired blocks, deterministic resampling, missing/altered data rejection and reproduction.
+
+**Still unresolved:** exposure-level HST mosaic ancestry, effective weight/exposure maps, validated electron-count shot noise and Drizzle covariance, independent HST epochs for Gaia and true instrument-calibrated flux/completeness. This version makes NO such claims.
+
 ## v0.17.0 — 2026-10-17
 
 **Expanded genuine HST crowding-controlled artificial-star source-recovery measurements.**
