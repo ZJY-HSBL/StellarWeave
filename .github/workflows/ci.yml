@@ -98,3 +98,4 @@ jobs:
           python -m stellarweave.noise_repeat_results --help
           python -m stellarweave.crowding_injections --help
           python -m stellarweave.crowding_results --help
+          python -m stellarweave.spatial_inference --help

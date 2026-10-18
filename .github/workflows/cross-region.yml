@@ -23,6 +23,7 @@ on:
       - stellarweave/noise_repeat_results.py
       - stellarweave/crowding_injections.py
       - stellarweave/crowding_results.py
+      - stellarweave/spatial_inference.py
       - stellarweave/psf_spatial.py
       - stellarweave/psf_results.py
   workflow_dispatch:
@@ -529,12 +530,36 @@ jobs:
           for f in ('recovery_crowding_distance.png','paired_flux_crowding.png','injection_site_coverage.png'):
               assert (root/f).stat().st_size>8000
           PY
+      - name: Audit all original artificial-star sites with spatial tile-block resampling
+        env:
+          SOURCE_RUN_ID: ${{ github.run_id }}
+          SOURCE_SHA: ${{ github.sha }}
+        run: |
+          python -m stellarweave.spatial_inference \
+            combined/spatial-transfer-*/expanded_injections.json \
+            --out docs/results/real_spatial_v18 \
+            --run-id "$SOURCE_RUN_ID" --source-commit "$SOURCE_SHA"
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          root=Path('docs/results/real_spatial_v18')
+          d=json.loads((root/'summary.json').read_text())
+          assert d['original_total_unique_sites']==288
+          assert d['original_total_trials']==864
+          assert len(d['tile_stats'])==27
+          assert len(d['spatial_tile_contrasts'])==18
+          assert d['tile_bootstrap_draws']==4000
+          assert d['tile_bootstrap_intervals_are_population_CIs'] is False
+          assert d['site_flux_repeats_treated_as_independent'] is False
+          for name in ('tile_block_recovery_intervals.png','spatial_contrast_uncertainty.png','prf_error_tile_uncertainty.png'):
+              assert (root/name).stat().st_size>8000
+          PY
       - name: Publish immutable-input real-data evidence to main
         if: github.ref == 'refs/heads/main'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/results/real_hst_v09 docs/results/real_hst_v12 docs/results/real_prf_v12 docs/results/real_prf_v13 docs/results/real_injections_v14 docs/results/real_noise_v15 docs/results/real_noise_v16 docs/results/real_crowding_v17
+          git add docs/results/real_hst_v09 docs/results/real_hst_v12 docs/results/real_prf_v12 docs/results/real_prf_v13 docs/results/real_injections_v14 docs/results/real_noise_v15 docs/results/real_noise_v16 docs/results/real_crowding_v17 docs/results/real_spatial_v18
           if git diff --cached --quiet; then
             echo "No experiment evidence changed"
           else
@@ -555,4 +580,5 @@ jobs:
             docs/results/real_noise_v15/
             docs/results/real_noise_v16/
             docs/results/real_crowding_v17/
+            docs/results/real_spatial_v18/
           retention-days: 30
