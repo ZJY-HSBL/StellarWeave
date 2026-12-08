@@ -1,18 +1,14 @@
 # StellarWeave — 星织
 
-**Astronomical Image Processing · Crowded-field Stellar Detection · Reliable Photometry**
-
 [![CI](https://github.com/ZJY-HSBL/StellarWeave/actions/workflows/ci.yml/badge.svg)](https://github.com/ZJY-HSBL/StellarWeave/actions/workflows/ci.yml) · [GitHub Releases](https://github.com/ZJY-HSBL/StellarWeave/releases)
 
-**v0.18.0 research prototype / 科研原型。** This repository does NOT yet contain a trained neural network, science-grade PSF photometry, or independently validated absolute astrometry. It DOES include real ACSGGCT/HST internal astrometric consistency measurements and held-out native-pixel PSF shape comparisons across three globular clusters, with measured tables, source reports and reproducible plots below.
+StellarWeave studies source detection, deblending and measurement uncertainty in crowded stellar fields. Experiments use ACSGGCT/HST observations of NGC 6397, NGC 6752 and NGC 104.
 
-## Purpose / 研究目标
-
-StellarWeave is designed to investigate faint stellar source detection, deblending, and measurement reliability in crowded telescope imagery. We are developing physically informed baselines, not merely applying YOLO to astronomy.
+Current work includes native-pixel PSF/PRF comparisons, internal astrometric consistency and artificial-star experiments. A trained neural detector, calibrated PSF photometry and independently validated absolute astrometry are not yet available.
 
 ## v0.18.0 — Spatial tile-block uncertainty for real HST artificial stars / 真实观测空间分块统计
 
-**Measured telescope evidence, not simulated plots:** This new spatial-statistics study uses all **864 existing v0.17 planted-star attempts at 288 distinct selected pixel locations** across NGC 6397, NGC 6752 and NGC 104. Each physical position was tested at 80×, 200× and 500× image-tile background RMS, so the three flux trials **must not be treated as independent source locations**. No v0.17 trial, star shape, crowding band, PRF training subset or detection result was changed, deleted or reselected.
+The spatial-statistics study uses all **864 existing v0.17 planted-star attempts at 288 distinct selected pixel locations** across NGC 6397, NGC 6752 and NGC 104. Each physical position was tested at 80×, 200× and 500× image-tile background RMS, so the three flux trials **must not be treated as independent source locations**. No v0.17 trial, star shape, crowding band, PRF training subset or detection result was changed, deleted or reselected.
 
 ### Result: NGC 104 crowded-field recovery gap, by source brightness
 
